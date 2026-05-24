@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(219, 219, 219);
+}
+
+.textArea {
+    display: block;
+    width: 95%;
+    height: 50px;
+    padding-top: 10px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    background-color: white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.keyBoard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.letter {
+    width: 40px;
+    height: 40px;
+    background-color: rgb(23, 97, 201);
+    color: white;
+    border-radius: 5px;
+    border: none;
+    margin: 5px;
+}
+
+.letter:hover {
+    background-color: rgb(7, 64, 145);
+}
+
+#del {
+    background-color: red;
+    color: white;
+    border: none;
+}
+
+#del:hover {
+    background-color: rgb(176, 0, 0);
+}
